@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Chatbot | Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page" data-auth-mode="login">
+    <main class="auth-shell">
+        <section class="auth-brand">
+            <div class="brand-mark">
+                <img class="brand-logo" src="assets/project-logo.jpeg" alt="Health Chatbot logo">
+            </div>
+            <h1>Health Chatbot</h1>
+            <p>Your intelligent health companion</p>
+        </section>
+
+        <section class="auth-card">
+            <div class="auth-tabs" role="tablist" aria-label="Authentication">
+                <a class="auth-tab is-active" href="login.html" aria-current="page">Login</a>
+                <a class="auth-tab" href="signup.html">Sign Up</a>
+            </div>
+
+            <form class="auth-form" id="login-form" novalidate>
+                <label class="auth-field">
+                    <span>Email</span>
+                    <input class="input-control" id="login-email" type="email" placeholder="hello@example.com" autocomplete="email" required>
+                </label>
+
+                <label class="auth-field">
+                    <span>Password</span>
+                    <input class="input-control" id="login-password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+                </label>
+
+                <div class="auth-link-row">
+                    <button class="text-link" id="forgot-password" type="button">Forgot Password?</button>
+                </div>
+
+                <button class="primary-cta" type="submit">Login</button>
+            </form>
+
+            <div class="or-divider"><span>or</span></div>
+
+            <button class="social-button" id="google-login" type="button">
+                <img class="social-logo" src="assets/google-logo.svg" alt="Google logo">
+                <span>Continue with Google</span>
+            </button>
+
+            <p class="auth-footer">
+                Don't have an account?
+                <a href="signup.html">Create your account</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/auth.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Chatbot | Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page" data-auth-mode="signup">
+    <main class="auth-shell">
+        <section class="auth-brand">
+            <div class="brand-mark">
+                <img class="brand-logo" src="assets/project-logo.jpeg" alt="Health Chatbot logo">
+            </div>
+            <h1>Health Chatbot</h1>
+            <p>Your intelligent health companion</p>
+        </section>
+
+        <section class="auth-card">
+            <div class="auth-tabs" role="tablist" aria-label="Authentication">
+                <a class="auth-tab" href="login.html">Login</a>
+                <a class="auth-tab is-active" href="signup.html" aria-current="page">Sign Up</a>
+            </div>
+
+            <form class="auth-form auth-grid" id="signup-form" novalidate>
+                <label class="auth-field field-full">
+                    <span>Full Name</span>
+                    <input class="input-control" id="signup-name" type="text" placeholder="Enter your full name" autocomplete="name" required>
+                </label>
+
+                <label class="auth-field field-full">
+                    <span>Username</span>
+                    <input class="input-control" id="signup-username" type="text" placeholder="Choose a username" autocomplete="username" required>
+                </label>
+
+                <label class="auth-field field-full">
+                    <span>Email</span>
+                    <input class="input-control" id="signup-email" type="email" placeholder="hello@example.com" autocomplete="email" required>
+                </label>
+
+                <label class="auth-field field-full">
+                    <span>Password</span>
+                    <input class="input-control" id="signup-password" type="password" placeholder="Create a password" autocomplete="new-password" required>
+                </label>
+
+                <label class="auth-field field-full">
+                    <span>Confirm Password</span>
+                    <input class="input-control" id="signup-confirm-password" type="password" placeholder="Confirm your password" autocomplete="new-password" required>
+                </label>
+
+                <button class="primary-cta field-full" type="submit">Create Account</button>
+            </form>
+
+            <div class="or-divider"><span>or</span></div>
+
+            <button class="social-button" id="google-signup" type="button">
+                <img class="social-logo" src="assets/google-logo.svg" alt="Google logo">
+                <span>Continue with Google</span>
+            </button>
+
+            <p class="auth-footer">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="js/api.js" defer></script>
+    <script src="js/auth.js" defer></script>
+</body>
+</html>
